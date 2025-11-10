@@ -1,0 +1,24 @@
+Table Row
+-name
+-age
+-subjects
+-grade
+-some javascript shii that says"fail" or "pass" based off inputed results
+
+section
+cgpa checker based off the results inputed
+
+javascript
+set the values of grades eg 
+a
+get the total inputted grades
+get
+
+
+All we want is a fucncton that checks the inputted score and returns a grade but first we need to define the range of A, B, C, D, E, fail
+then call the function after the user has inputted a score then the function return the grade, sounds easy
+
+
+or we make a function that takes in the user input then passes it through multiple if and elif statements then returns a grade for the score the user inputted
+1. create the function first
+2. event listener on the inputs then pass the function in the event listener the add the grade element to the html
